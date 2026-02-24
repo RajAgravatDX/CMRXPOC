@@ -1,0 +1,5 @@
+{"sessionId":"17b448","location":"GlassTabBar.tsx:TOP","message":"GlassTabBar module loaded","data":{"hypothesisId":"A,B"},"timestamp":1771576581754}
+{"sessionId":"17b448","location":"index.js:TOP","message":"JS bundle started loading","data":{"hypothesisId":"D","platform":"android"},"timestamp":1771576581844}
+{"sessionId":"17b448","location":"index.js:AFTER_IMPORTS","message":"All imports resolved successfully","data":{"hypothesisId":"D"},"timestamp":1771576581846}
+{"sessionId":"17b448","location":"App.tsx:App","message":"App component rendering","data":{"hypothesisId":"D","platform":"android"},"timestamp":1771576582119}
+{"sessionId":"17b448","location":"GlassTabBar.tsx:RENDER","message":"GlassTabBar rendering, about to render BlurView","data":{"hypothesisId":"A","platform":"android"},"timestamp":1771576582640}
