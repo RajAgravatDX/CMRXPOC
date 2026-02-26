@@ -14,6 +14,12 @@ const NOTIFICATIONS = [
   {id: '10', title: 'Friend joined', body: 'Taylor just signed up. Say hi!', color: '#00B894', time: '1d ago', icon: '👋'},
   {id: '11', title: 'Backup complete', body: 'Your data has been backed up.', color: '#0984E3', time: '1d ago', icon: '☁️'},
   {id: '12', title: 'Review request', body: 'How was your experience yesterday?', color: '#FDCB6E', time: '2d ago', icon: '⭐'},
+  {id: '13', title: 'Welcome!', body: 'Thanks for joining the app.', color: '#FF6B6B', time: '2m ago', icon: '🎉'},
+  {id: '14', title: 'New follower', body: 'Alex started following you.', color: '#4ECDC4', time: '15m ago', icon: '👤'},
+  {id: '15', title: 'Payment received', body: 'You received $42.00 from Jordan.', color: '#45B7D1', time: '1h ago', icon: '💰'},
+  {id: '16', title: 'Update available', body: 'Version 2.4 is ready to install.', color: '#96CEB4', time: '2h ago', icon: '🔄'},
+  {id: '17', title: 'Reminder', body: 'Team meeting starts in 30 minutes.', color: '#FFEAA7', time: '3h ago', icon: '⏰'},
+  {id: '18', title: 'New message', body: 'Sam: Hey, are you free tonight?', color: '#DDA0DD', time: '4h ago', icon: '💬'},
 ];
 
 export default function NotificationsScreen() {
@@ -66,6 +72,7 @@ const styles = StyleSheet.create({
     borderRadius: 16,
     padding: 14,
     marginBottom: 12,
+    height: 100,
   },
   iconCircle: {
     width: 44,

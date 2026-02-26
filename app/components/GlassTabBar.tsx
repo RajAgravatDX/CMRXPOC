@@ -372,6 +372,7 @@ const styles = StyleSheet.create({
     shadowRadius: 30,
     elevation: 16,
     backgroundColor: 'rgba(255,255,255,0.2)',
+    // backgroundColor: '#rgba(1,1,1,0.2)',
   },
   pill: {
     position: 'absolute',
